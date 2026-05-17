@@ -1,0 +1,16 @@
+# Node
+node_modules/
+
+# Logs
+npm-debug.log*
+logs/
+
+# System
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Local storage
+*.local

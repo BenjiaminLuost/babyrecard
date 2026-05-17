@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>babyrecard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-text">
+        <h1>babyrecard</h1>
+        <p>记录每一个可爱瞬间，陪伴成长的每一天。</p>
+      </div>
+      <div class="hero-illu">👶🌟</div>
+    </header>
+
+    <main>
+      <section class="card form-card">
+        <h2>新增成长记录</h2>
+        <form id="entryForm">
+          <label>
+            宝贝昵称
+            <input type="text" id="name" placeholder="例如：小萌" required />
+          </label>
+          <label>
+            日期
+            <input type="date" id="date" required />
+          </label>
+          <label>
+            成长记录
+            <textarea id="note" rows="4" placeholder="写下今天的特别时刻..." required></textarea>
+          </label>
+          <label>
+            照片链接（可选）
+            <input type="url" id="photo" placeholder="https://example.com/baby.jpg" />
+          </label>
+          <button type="submit" class="primary-btn">保存记录</button>
+        </form>
+      </section>
+
+      <section class="card entries-card">
+        <div class="entries-header">
+          <h2>成长记录列表</h2>
+          <small>一条条珍贵回忆，慢慢发芽。</small>
+        </div>
+        <div id="entries" class="entries"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 宝贝成长记，温暖陪伴每一刻。</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
